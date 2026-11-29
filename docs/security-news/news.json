@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-28T19:51:37.280321",
+  "generated_at": "2026-11-29T06:57:30.668296",
   "items": [
     {
-      "title": "U.S. CISA adds Drupal Core and GeoServer flaws to its Known Exploited Vulnerabilities catalog",
-      "url": "https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-      "published": "Sat, 28 Nov 2026 18:44:38 +0000",
-      "source": "Security Affairs"
+      "title": "CVE-2026-138096",
+      "url": "https://www.tenable.com/cve/CVE-2026-138096",
+      "published": "Sun, 29 Nov 2026 00:16:58 GMT",
+      "source": "Tenable CVE"
     },
     {
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "published": "Sat, 28 Nov 2026 12:45:59 -0500",
-      "source": "BleepingComputer"
+      "title": "CVE-2026-138094",
+      "url": "https://www.tenable.com/cve/CVE-2026-138094",
+      "published": "Sun, 29 Nov 2026 00:16:58 GMT",
+      "source": "Tenable CVE"
     },
     {
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "published": "Sat, 28 Nov 2026 10:32:49 -0500",
-      "source": "BleepingComputer"
+      "title": "CVE-2026-138093",
+      "url": "https://www.tenable.com/cve/CVE-2026-138093",
+      "published": "Sun, 29 Nov 2026 00:16:58 GMT",
+      "source": "Tenable CVE"
     }
   ]
 }
