@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-29T20:18:40.895680",
+  "generated_at": "2026-11-30T07:44:42.905394",
   "items": [
     {
-      "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 10",
-      "url": "https://securityaffairs.com/204269/ai/security-affairs-ai-cybersecurity-newsletter-round-10.html",
-      "published": "Sun, 29 Nov 2026 16:30:40 +0000",
+      "title": "Open Directories Expose a Crew Targeting US Hospitals and Law Firms",
+      "url": "https://securityaffairs.com/204278/cyber-crime/open-directories-expose-a-crew-targeting-us-hospitals-and-law-firms.html",
+      "published": "Mon, 30 Nov 2026 07:15:39 +0000",
       "source": "Security Affairs"
     },
     {
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "published": "Sun, 29 Nov 2026 10:16:42 -0500",
-      "source": "BleepingComputer"
+      "title": "Hex.pm Attack Exposes a Flaw Dating Back to 2016",
+      "url": "https://securityaffairs.com/204298/uncategorized/hex-pm-attack-exposes-a-flaw-dating-back-to-2016.html",
+      "published": "Mon, 30 Nov 2026 06:52:33 +0000",
+      "source": "Security Affairs"
     },
     {
-      "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 124",
-      "url": "https://securityaffairs.com/204244/malware/security-affairs-malware-newsletter-round-124.html",
-      "published": "Sun, 29 Nov 2026 14:50:46 +0000",
-      "source": "Security Affairs"
+      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "published": "Mon, 30 Nov 2026 11:16:07 +0530",
+      "source": "The Hacker News"
     }
   ]
 }
