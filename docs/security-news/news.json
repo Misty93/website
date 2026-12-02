@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-01T01:41:31.433083",
+  "generated_at": "2026-12-02T10:36:59.597056",
   "items": [
     {
-      "title": "737,793 Payment Cards Found on Server Linked to AI-Assisted Attacks",
-      "url": "https://securityaffairs.com/204347/uncategorized/737793-payment-cards-found-on-server-linked-to-ai-assisted-attacks.html",
-      "published": "Mon, 30 Nov 2026 23:33:41 +0000",
-      "source": "Security Affairs"
-    },
-    {
-      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-      "published": "Mon, 30 Nov 2026 18:16:29 -0500",
+      "title": "FBI warns of scammers impersonating European venture capitalists",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+      "published": "Wed, 02 Dec 2026 05:16:28 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Germany’s BSI Reviews Unproven RSA-2048 Cracking Claim",
-      "url": "https://securityaffairs.com/204348/hacking/bsi-reviews-unproven-rsa-2048-cracking-claim.html",
-      "published": "Mon, 30 Nov 2026 21:47:57 +0000",
-      "source": "Security Affairs"
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "published": "Wed, 02 Dec 2026 14:56:17 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Google upgrades Android security and scam protection features",
+      "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+      "published": "Wed, 02 Dec 2026 03:54:02 -0500",
+      "source": "BleepingComputer"
     }
   ]
 }
