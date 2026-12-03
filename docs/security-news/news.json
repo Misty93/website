@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-02T10:36:59.597056",
+  "generated_at": "2026-12-03T14:55:14.810651",
   "items": [
     {
-      "title": "FBI warns of scammers impersonating European venture capitalists",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-      "published": "Wed, 02 Dec 2026 05:16:28 -0500",
+      "title": "Critical vBulletin Flaw Allows Remote Code Execution Without Login",
+      "url": "https://securityaffairs.com/204603/hacking/critical-vbulletin-flaw-allows-remote-code-execution-without-login.html",
+      "published": "Thu, 03 Dec 2026 14:46:13 +0000",
+      "source": "Security Affairs"
+    },
+    {
+      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+      "published": "Thu, 03 Dec 2026 09:14:17 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-      "published": "Wed, 02 Dec 2026 14:56:17 +0530",
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "published": "Thu, 03 Dec 2026 19:43:09 +0530",
       "source": "The Hacker News"
-    },
-    {
-      "title": "Google upgrades Android security and scam protection features",
-      "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
-      "published": "Wed, 02 Dec 2026 03:54:02 -0500",
-      "source": "BleepingComputer"
     }
   ]
 }
