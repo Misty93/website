@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-04T13:19:45.769376",
+  "generated_at": "2026-12-05T07:15:42.267122",
   "items": [
     {
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "published": "Fri, 04 Dec 2026 08:05:24 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "published": "Fri, 04 Dec 2026 17:32:04 +0530",
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "published": "Sat, 05 Dec 2026 11:25:22 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "published": "Fri, 04 Dec 2026 17:06:14 +0530",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "published": "Sat, 05 Dec 2026 11:21:09 +0530",
       "source": "The Hacker News"
+    },
+    {
+      "title": "Kaspersky uncovers new HiveMind backdoor targeting Russia and Belarus",
+      "url": "https://securityaffairs.com/204682/malware/kaspersky-uncovers-new-hivemind-backdoor-targeting-russia-and-belarus.html",
+      "published": "Fri, 04 Dec 2026 22:34:20 +0000",
+      "source": "Security Affairs"
     }
   ]
 }
