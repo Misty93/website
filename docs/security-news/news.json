@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-05T07:15:42.267122",
+  "generated_at": "2026-12-05T20:15:56.335468",
   "items": [
     {
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "published": "Sat, 05 Dec 2026 11:25:22 +0530",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "published": "Sat, 05 Dec 2026 14:29:11 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "published": "Sat, 05 Dec 2026 23:42:30 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "published": "Sat, 05 Dec 2026 11:21:09 +0530",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "published": "Sat, 05 Dec 2026 22:58:53 +0530",
       "source": "The Hacker News"
-    },
-    {
-      "title": "Kaspersky uncovers new HiveMind backdoor targeting Russia and Belarus",
-      "url": "https://securityaffairs.com/204682/malware/kaspersky-uncovers-new-hivemind-backdoor-targeting-russia-and-belarus.html",
-      "published": "Fri, 04 Dec 2026 22:34:20 +0000",
-      "source": "Security Affairs"
     }
   ]
 }
