@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-06T07:01:37.180968",
+  "generated_at": "2026-12-06T20:16:27.144107",
   "items": [
     {
-      "title": "Greece takes tax portal offline after cyberattack on government systems",
-      "url": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html",
-      "published": "Sun, 06 Dec 2026 05:49:22 +0000",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "published": "Sun, 06 Dec 2026 13:36:49 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "published": "Sun, 06 Dec 2026 12:23:14 -0500",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 11",
+      "url": "https://securityaffairs.com/204803/ai/security-affairs-ai-cybersecurity-newsletter-round-11.html",
+      "published": "Sun, 06 Dec 2026 17:17:20 +0000",
       "source": "Security Affairs"
-    },
-    {
-      "title": "Mixpanel discloses new security breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-      "published": "Sat, 05 Dec 2026 15:33:30 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "published": "Sat, 05 Dec 2026 14:29:11 -0500",
-      "source": "BleepingComputer"
     }
   ]
 }
