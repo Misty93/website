@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-08T01:45:18.428773",
+  "generated_at": "2026-12-08T23:26:09.260739",
   "items": [
     {
-      "title": "AARP takes systems offline over AI-related security concerns",
-      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-      "published": "Mon, 07 Dec 2026 20:25:53 -0500",
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "published": "Tue, 08 Dec 2026 17:56:57 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-      "published": "Mon, 07 Dec 2026 17:32:02 -0500",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "published": "Tue, 08 Dec 2026 17:26:09 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "CVE-2026-96782",
-      "url": "https://www.tenable.com/cve/CVE-2026-96782",
-      "published": "Mon, 07 Dec 2026 22:19:05 GMT",
-      "source": "Tenable CVE"
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "published": "Tue, 08 Dec 2026 16:55:55 -0500",
+      "source": "BleepingComputer"
     }
   ]
 }
