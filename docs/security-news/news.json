@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-08T23:26:09.260739",
+  "generated_at": "2026-12-09T10:54:25.991231",
   "items": [
     {
-      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-      "published": "Tue, 08 Dec 2026 17:56:57 -0500",
-      "source": "BleepingComputer"
+      "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-024/",
+      "published": "Wed, 09 Dec 2026 10:16:02 CET",
+      "source": "CERT EU"
     },
     {
-      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-      "published": "Tue, 08 Dec 2026 17:26:09 -0500",
-      "source": "BleepingComputer"
+      "title": "iis2bleed: how an HTTP/2 crash in Windows became remote code execution on IIS",
+      "url": "https://securityaffairs.com/205069/hacking/iis2bleed-how-an-http-2-crash-in-windows-became-remote-code-execution-on-iis.html",
+      "published": "Wed, 09 Dec 2026 09:46:02 +0000",
+      "source": "Security Affairs"
     },
     {
-      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-      "published": "Tue, 08 Dec 2026 16:55:55 -0500",
+      "title": "Microsoft fixes boot issues caused by recent Windows updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+      "published": "Wed, 09 Dec 2026 04:44:22 -0500",
       "source": "BleepingComputer"
     }
   ]
