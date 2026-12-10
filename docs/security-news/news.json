@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-09T10:54:25.991231",
+  "generated_at": "2026-12-10T02:46:53.619586",
   "items": [
     {
-      "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
-      "url": "https://cert.europa.eu/publications/security-advisories/2026-024/",
-      "published": "Wed, 09 Dec 2026 10:16:02 CET",
-      "source": "CERT EU"
+      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+      "published": "Wed, 09 Dec 2026 18:05:10 -0500",
+      "source": "BleepingComputer"
     },
     {
-      "title": "iis2bleed: how an HTTP/2 crash in Windows became remote code execution on IIS",
-      "url": "https://securityaffairs.com/205069/hacking/iis2bleed-how-an-http-2-crash-in-windows-became-remote-code-execution-on-iis.html",
-      "published": "Wed, 09 Dec 2026 09:46:02 +0000",
+      "title": "Attackers Target Critical Ivanti ITSM Vulnerability After Disclosure",
+      "url": "https://securityaffairs.com/205120/hacking/attackers-target-critical-ivanti-itsm-vulnerability-after-disclosure.html",
+      "published": "Wed, 09 Dec 2026 22:02:18 +0000",
       "source": "Security Affairs"
     },
     {
-      "title": "Microsoft fixes boot issues caused by recent Windows updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-      "published": "Wed, 09 Dec 2026 04:44:22 -0500",
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "published": "Wed, 09 Dec 2026 15:57:15 -0500",
       "source": "BleepingComputer"
     }
   ]
