@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-10T02:46:53.619586",
+  "generated_at": "2026-12-11T05:41:30.467007",
   "items": [
     {
-      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-      "published": "Wed, 09 Dec 2026 18:05:10 -0500",
-      "source": "BleepingComputer"
+      "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "published": "Fri, 11 Dec 2026 10:33:54 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Attackers Target Critical Ivanti ITSM Vulnerability After Disclosure",
-      "url": "https://securityaffairs.com/205120/hacking/attackers-target-critical-ivanti-itsm-vulnerability-after-disclosure.html",
-      "published": "Wed, 09 Dec 2026 22:02:18 +0000",
-      "source": "Security Affairs"
+      "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+      "published": "Thu, 10 Dec 2026 23:19:17 CET",
+      "source": "CERT EU"
     },
     {
-      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-      "published": "Wed, 09 Dec 2026 15:57:15 -0500",
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "published": "Thu, 10 Dec 2026 18:15:51 -0500",
       "source": "BleepingComputer"
     }
   ]
