@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-11T05:41:30.467007",
+  "generated_at": "2026-12-12T05:41:07.835075",
   "items": [
     {
-      "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
-      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "published": "Fri, 11 Dec 2026 10:33:54 +0530",
-      "source": "The Hacker News"
+      "title": "Ryanair Confirms 500,000 Passengers Exposed in Breach at Payment Firm Apexx",
+      "url": "https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html",
+      "published": "Fri, 11 Dec 2026 23:08:44 +0000",
+      "source": "Security Affairs"
     },
     {
-      "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
-      "url": "https://cert.europa.eu/publications/security-advisories/2026-027/",
-      "published": "Thu, 10 Dec 2026 23:19:17 CET",
-      "source": "CERT EU"
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "published": "Fri, 11 Dec 2026 15:16:48 -0500",
+      "source": "BleepingComputer"
     },
     {
-      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-      "published": "Thu, 10 Dec 2026 18:15:51 -0500",
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "published": "Fri, 11 Dec 2026 14:28:28 -0500",
       "source": "BleepingComputer"
     }
   ]
