@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13 08:32:12 UTC",
+  "generated_at": "2026-12-14 00:49:09 UTC",
   "source": {
     "name": "Phishing.Database",
     "url": "https://github.com/Phishing-Database/Phishing.Database",
@@ -12,6 +12,12 @@
     ]
   },
   "domains": [
+    "app-exodus.at",
+    "exds-webapp.com",
+    "exodusapp.org",
+    "exodusapp.us.com",
+    "ex-trustwallet.com",
+    "phantom-wallet.co",
     "boutique-dofus.fr",
     "grcontestzackretsport.000webhostapp.com",
     "societegeneral-securedaccount.fr",
@@ -505,13 +511,7 @@
     "0205ya1h00inc092irs89vire092doc09ioswin.github.io",
     "020c184d.webmailonline.pages.dev",
     "020k365.com",
-    "020life.com",
-    "020saibo.com",
-    "021034662015959.kitlanchesisa.com.br",
-    "0211ze21ze212ez1ezze-d19e64.ingress-earth.ewp.live",
-    "0215412pageaccountserve23-confirm.start.page",
-    "021bag.com",
-    "021c.awzh.workers.dev"
+    "020life.com"
   ],
   "urls": [
     "https://www.boutique-dofus.fr",
@@ -1520,7 +1520,7 @@
   "stats": {
     "domains": {
       "displayed": 500,
-      "collected_before_limit": 393236,
+      "collected_before_limit": 393242,
       "limit": 500
     },
     "urls": {
