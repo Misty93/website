@@ -3,7 +3,7 @@ import json
 from datetime import datetime, timezone
 from html import escape
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, urljoin, urlunsplit
 from urllib.request import Request, urlopen
 import feedparser
 
@@ -26,11 +26,17 @@ def main():
         if feed.bozo or not feed.entries:
             raise ValueError(f"Invalid or empty feed: {category}")
         for entry in feed.entries:
-            link = entry.get("link", "")
-            parsed = urlsplit(link)
+            raw_link = str(entry.get("link") or entry.get("id") or "").strip()
             title = entry.get("title", "").strip()
-            if parsed.scheme != "https" or parsed.hostname not in ("ncsc.hr", "www.ncsc.hr") or not title:
+            if not raw_link or not title:
+                print(f"Skipping entry without link or title: {category}")
                 continue
+            link = urljoin("https://ncsc.hr/", raw_link)
+            parsed = urlsplit(link)
+            if parsed.scheme not in ("http", "https") or parsed.hostname not in ("ncsc.hr", "www.ncsc.hr") or parsed.username or parsed.password:
+                print(f"Skipping unexpected article URL: {parsed.scheme} {parsed.hostname}")
+                continue
+            link = urlunsplit(("https", parsed.netloc, parsed.path, parsed.query, ""))
             date = entry.get("published_parsed") or entry.get("updated_parsed")
             timestamp = calendar.timegm(date) if date else 0
             published = entry.get("published") or entry.get("updated") or "Datum nije dostupan"
