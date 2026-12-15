@@ -1,0 +1,31 @@
+name: Fetch NCSC-HR Security Feed
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ncsc-hr-feed
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install feedparser
+      - run: python fetch_ncsc.py
+      - name: Commit and push
+        run: |
+          git config user.name "leonorabot"
+          git config user.email "actions@github.com"
+          git add docs/ncsc-hr-security-feed/index.html
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update NCSC-HR Security Feed"
+          git pull --rebase origin "${{ github.ref_name }}"
+          git push origin HEAD
