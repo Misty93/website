@@ -97,6 +97,7 @@
       list-style: none;
       display: flex;
       gap: 1.5rem;
+      flex-wrap: wrap;
       margin: 0;
       padding: 0;
     }
@@ -281,7 +282,10 @@
         </li>
 
         <li>
-          <a href="/security-news/">Security News</a>
+          <a href="/security-news/">Global Security News</a>
+        </li>
+
+        <li>
           <a href="/ncsc-hr-security-feed/">NCSC-HR Security Feed</a>
         </li>
 
@@ -310,6 +314,11 @@
     <p>
       Knock knock. Who’s there? Everyone. You left your ports open.
     </p>
+
+    <section id="latest-ncsc" style="margin-top: 4rem;">
+      <h2>Latest in Croatian Cybersecurity</h2>
+      <div id="ncsc-item">Loading...</div>
+    </section>
 
     <section id="latest-news" style="margin-top: 4rem;">
       <h2>Latest in Cybersec World</h2>
@@ -349,6 +358,28 @@
       }
 
       return response.json();
+    }
+
+    async function loadLatestNcsc() {
+      const container = document.getElementById("ncsc-item");
+      try {
+        const feed = await fetchJson("/ncsc-hr-security-feed/news.json");
+        container.replaceChildren();
+        for (const item of (feed.items || []).slice(0, 3)) {
+          const url = new URL(item.url);
+          if (url.protocol !== "https:" || !["ncsc.hr", "www.ncsc.hr"].includes(url.hostname)) continue;
+          const row = document.createElement("div");
+          row.className = "list-item";
+          const link = document.createElement("a");
+          link.href = url.href;
+          link.textContent = item.title;
+          row.append(link);
+          container.append(row);
+        }
+        if (!container.childElementCount) container.textContent = "No NCSC-HR updates available yet.";
+      } catch (error) {
+        container.textContent = "NCSC-HR updates are currently unavailable.";
+      }
     }
 
     async function loadLatestNews() {
@@ -522,6 +553,7 @@
 
     async function loadLatest() {
       await Promise.allSettled([
+        loadLatestNcsc(),
         loadLatestNews(),
         loadLatestBlog(),
         loadLatestIoc(),

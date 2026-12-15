@@ -1,4 +1,5 @@
 import calendar
+import json
 from datetime import datetime, timezone
 from html import escape
 from pathlib import Path
@@ -46,6 +47,11 @@ def main():
     temporary = path.with_suffix(".tmp")
     temporary.write_text(HEADER + controls + "\n".join(rows) + FOOTER, encoding="utf-8")
     temporary.replace(path)
+    latest = sorted(articles.items(), key=lambda item: item[1][0], reverse=True)[:3]
+    json_path = path.parent / "news.json"
+    json_tmp = json_path.with_suffix(".tmp")
+    json_tmp.write_text(json.dumps({"items": [{"url": link, "title": title, "published": published, "category": category} for link, (_, title, published, category) in latest]}, ensure_ascii=False, indent=2), encoding="utf-8")
+    json_tmp.replace(json_path)
 
 if __name__ == "__main__":
     main()
