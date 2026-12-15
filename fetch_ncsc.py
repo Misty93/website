@@ -1,0 +1,51 @@
+import calendar
+from datetime import datetime, timezone
+from html import escape
+from pathlib import Path
+from urllib.parse import urlsplit
+from urllib.request import Request, urlopen
+import feedparser
+
+FEEDS = {
+    "Security Alerts": "https://ncsc.hr/rss/sigurnosna-upozorenja",
+    "News": "https://ncsc.hr/rss/novosti",
+}
+HEADER = "<!DOCTYPE html>\n<html lang=\"hr\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta\n    name=\"viewport\"\n    content=\"width=device-width, initial-scale=1.0\"\n  >\n  <title>NCSC-HR Security Feed</title>\n\n  <style>\n    body {\n      background-color: #121212;\n      color: #ffffff;\n      font-family: sans-serif;\n      padding: 2rem;\n      margin: 0;\n    }\n\n    h1 {\n      color: #ff4500;\n      font-size: 2rem;\n      margin-bottom: 1rem;\n    }\n\n    a {\n      color: #ff4500;\n      text-decoration: none;\n    }\n\n    a:hover {\n      text-decoration: underline;\n    }\n\n    .news-item {\n      margin-bottom: 1.5rem;\n      padding-bottom: 1rem;\n      border-bottom: 1px solid #333333;\n    }\n\n    .source {\n      font-size: 0.9em;\n      color: #aaaaaa;\n    }\n  </style>\n</head>\n\n<body>\n  <h1>NCSC-HR Security Feed</h1>\n\n  <p>\n    <a href=\"/\">← Back to homepage</a>\n  </p>\n\n  <p>Stay informed with cybersecurity news and security advisories relevant to Croatia, sourced directly from the National Cyber Security Centre (NCSC-HR).</p>\n  <p><a href=\"https://ncsc.hr/rss/sigurnosna-upozorenja\">Security Alerts RSS</a> · <a href=\"https://ncsc.hr/rss/novosti\">News RSS</a></p>\n"
+FOOTER = "\n  <p class=\"source\">Content sourced from NCSC-HR. She Hunts Threats is independent and not affiliated with NCSC-HR.</p>\n  <p><a href=\"/\">← Back to homepage</a></p>\n</body>\n</html>\n"
+
+def main():
+    articles = {}
+    for category, url in FEEDS.items():
+        request = Request(url, headers={"User-Agent": "SheHuntsThreats/1.0"})
+        with urlopen(request, timeout=30) as response:
+            data = response.read(5000001)
+        if len(data) > 5000000:
+            raise ValueError("Feed exceeds size limit")
+        feed = feedparser.parse(data)
+        if feed.bozo or not feed.entries:
+            raise ValueError(f"Invalid or empty feed: {category}")
+        for entry in feed.entries:
+            link = entry.get("link", "")
+            parsed = urlsplit(link)
+            title = entry.get("title", "").strip()
+            if parsed.scheme != "https" or parsed.hostname not in ("ncsc.hr", "www.ncsc.hr") or not title:
+                continue
+            date = entry.get("published_parsed") or entry.get("updated_parsed")
+            timestamp = calendar.timegm(date) if date else 0
+            published = entry.get("published") or entry.get("updated") or "Datum nije dostupan"
+            articles.setdefault(link, (timestamp, title, published, category))
+    if not articles:
+        raise ValueError("No valid NCSC-HR articles")
+    rows = []
+    for link, (_, title, published, category) in sorted(articles.items(), key=lambda item: item[1][0], reverse=True):
+        rows.append(f'<div class="news-item" data-category="{escape(category)}"><a href="{escape(link, quote=True)}" target="_blank" rel="noopener noreferrer"><strong>{escape(title)}</strong></a><br><span class="source">NCSC-HR · {escape(category)} · {escape(published)}</span></div>')
+    controls = """<p><button type="button" data-filter="All">All Updates</button> <button type="button" data-filter="Security Alerts">Security Alerts</button> <button type="button" data-filter="News">News</button></p>
+<script>document.querySelectorAll('[data-filter]').forEach(button => button.addEventListener('click', () => {document.querySelectorAll('[data-category]').forEach(item => {item.hidden = button.dataset.filter !== 'All' && item.dataset.category !== button.dataset.filter;});}));</script>"""
+    path = Path("docs/ncsc-hr-security-feed/index.html")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(".tmp")
+    temporary.write_text(HEADER + controls + "\n".join(rows) + FOOTER, encoding="utf-8")
+    temporary.replace(path)
+
+if __name__ == "__main__":
+    main()
