@@ -7,10 +7,7 @@ from urllib.parse import urlsplit, urljoin, urlunsplit
 from urllib.request import Request, urlopen
 import feedparser
 
-FEEDS = {
-    "Security Alerts": "https://ncsc.hr/rss/sigurnosna-upozorenja",
-    "News": "https://ncsc.hr/rss/novosti",
-}
+FEEDS = {"All": "https://ncsc.hr/rss"}
 HEADER = "<!DOCTYPE html>\n<html lang=\"hr\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta\n    name=\"viewport\"\n    content=\"width=device-width, initial-scale=1.0\"\n  >\n  <title>NCSC-HR Security Feed</title>\n\n  <style>\n    body {\n      background-color: #121212;\n      color: #ffffff;\n      font-family: sans-serif;\n      padding: 2rem;\n      margin: 0;\n    }\n\n    h1 {\n      color: #ff4500;\n      font-size: 2rem;\n      margin-bottom: 1rem;\n    }\n\n    a {\n      color: #ff4500;\n      text-decoration: none;\n    }\n\n    a:hover {\n      text-decoration: underline;\n    }\n\n    .news-item {\n      margin-bottom: 1.5rem;\n      padding-bottom: 1rem;\n      border-bottom: 1px solid #333333;\n    }\n\n    .source {\n      font-size: 0.9em;\n      color: #aaaaaa;\n    }\n  </style>\n</head>\n\n<body>\n  <h1>NCSC-HR Security Feed</h1>\n\n  <p>\n    <a href=\"/\">← Back to homepage</a>\n  </p>\n\n  <p>Stay informed with cybersecurity news and security advisories relevant to Croatia, sourced directly from the National Cyber Security Centre (NCSC-HR).</p>\n  <p><a href=\"https://ncsc.hr/rss/sigurnosna-upozorenja\">Security Alerts RSS</a> · <a href=\"https://ncsc.hr/rss/novosti\">News RSS</a></p>\n"
 FOOTER = "\n  <p class=\"source\">Content sourced from NCSC-HR. She Hunts Threats is independent and not affiliated with NCSC-HR.</p>\n  <p><a href=\"/\">← Back to homepage</a></p>\n</body>\n</html>\n"
 
@@ -23,9 +20,12 @@ def main():
         if len(data) > 5000000:
             raise ValueError("Feed exceeds size limit")
         feed = feedparser.parse(data)
-        if feed.bozo or not feed.entries:
+        if not feed.entries:
             raise ValueError(f"Invalid or empty feed: {category}")
+        print(f"Fetched {len(feed.entries)} entries; parser warning: {feed.get('bozo_exception', '')}")
         for entry in feed.entries:
+            tags = {str(tag.get("term", "")).strip().casefold() for tag in entry.get("tags", [])}
+            category = "Security Alerts" if "sigurnosna upozorenja" in tags else "News"
             raw_link = str(entry.get("link") or entry.get("id") or "").strip()
             title = entry.get("title", "").strip()
             if not raw_link or not title:
@@ -43,6 +43,7 @@ def main():
             articles.setdefault(link, (timestamp, title, published, category))
     if not articles:
         raise ValueError("No valid NCSC-HR articles")
+    print(f"Accepted {len(articles)} articles")
     rows = []
     for link, (_, title, published, category) in sorted(articles.items(), key=lambda item: item[1][0], reverse=True):
         rows.append(f'<div class="news-item" data-category="{escape(category)}"><a href="{escape(link, quote=True)}" target="_blank" rel="noopener noreferrer"><strong>{escape(title)}</strong></a><br><span class="source">NCSC-HR · {escape(category)} · {escape(published)}</span></div>')
