@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "url": "https://ncsc.hr/hr/rss-kanali-za-pracenje-objava-ncsc-hr",
+      "title": "RSS kanali za praćenje objava NCSC-HR",
+      "published": "Wed, 16 Dec 2026 09:27:34 GMT",
+      "category": "News"
+    },
+    {
       "url": "https://ncsc.hr/hr/aktivno-iskoristavanje-kriticne-ranjivosti-u-net-razvojnom-okviru",
       "title": "Aktivno iskorištavanje kritične ranjivosti u .NET razvojnom okviru",
       "published": "Wed, 09 Dec 2026 16:08:56 GMT",
@@ -11,12 +17,6 @@
       "title": "Republika Hrvatska sudjelovala u međunarodnoj NATO vježbi kibernetičke sigurnosti Cyber Coalition 2026",
       "published": "Mon, 07 Dec 2026 13:31:12 GMT",
       "category": "News"
-    },
-    {
-      "url": "https://ncsc.hr/hr/kriticne-ranjivosti-u-programskom-jeziku-java",
-      "title": "Kritične ranjivosti u programskom jeziku Java",
-      "published": "Mon, 23 Nov 2026 15:32:45 GMT",
-      "category": "Security Alerts"
     }
   ]
 }
