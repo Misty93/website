@@ -4,8 +4,8 @@ on:
     - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
     inputs:
-      test_discord:
-        description: Send a Discord integration test message
+      backfill_discord:
+        description: Publish existing NCSC articles once
         type: boolean
         default: false
 permissions:
@@ -23,27 +23,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Test Discord webhook
-        if: ${{ inputs.test_discord == true }}
-        env:
-          DISCORD_NCSC_WEBHOOK: ${{ secrets.DISCORD_NCSC_WEBHOOK }}
-        run: |
-          python - <<'PY'
-          import os, json
-          from urllib.request import Request, urlopen
-          url = os.environ.get('DISCORD_NCSC_WEBHOOK')
-          if not url:
-              raise SystemExit('Discord webhook secret missing')
-          try:
-              with urlopen(Request(url, data=json.dumps({'content': 'NCSC-HR Security Feed integration test successful.', 'allowed_mentions': {'parse': []}}).encode(), headers={'Content-Type': 'application/json', 'User-Agent': 'SheHuntsThreats/1.0'}), timeout=20) as response:
-                  print('Discord HTTP status:', response.status)
-          except Exception as exc:
-              raise SystemExit('Discord test failed: ' + type(exc).__name__ + ' ' + str(getattr(exc, 'code', '')))
-          PY
       - run: pip install feedparser
       - run: python fetch_ncsc.py
         env:
           DISCORD_NCSC_WEBHOOK: ${{ secrets.DISCORD_NCSC_WEBHOOK }}
+          NCSC_BACKFILL: ${{ inputs.backfill_discord }}
       - name: Commit and push
         run: |
           git config user.name "leonorabot"

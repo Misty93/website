@@ -20,11 +20,15 @@ def notify_discord(articles):
         return
     state = Path("ncsc_discord_seen.json")
     ordered = sorted(articles.items(), key=lambda item: item[1][0])
-    if not state.exists():
-        state.write_text(json.dumps(sorted(articles), indent=2), encoding="utf-8")
-        print("Discord baseline initialized; historical articles not posted")
-        return
-    seen = set(json.loads(state.read_text(encoding="utf-8")))
+    seen = set(json.loads(state.read_text(encoding="utf-8"))) if state.exists() else set()
+    if os.environ.get("NCSC_BACKFILL") == "true":
+        marker = "__initial_backfill_completed__"
+        if marker not in seen:
+            if "__initial_backfill_started__" not in seen:
+                seen = {"__initial_backfill_started__"}
+                state.write_text(json.dumps(sorted(seen), indent=2), encoding="utf-8")
+    else:
+        marker = None
     for link, (_, title, published, category) in ordered:
         if link in seen:
             continue
@@ -43,6 +47,10 @@ def notify_discord(articles):
         seen.add(link)
         state.write_text(json.dumps(sorted(seen), indent=2), encoding="utf-8")
         time.sleep(1)
+    else:
+        if marker:
+            seen.add(marker)
+            state.write_text(json.dumps(sorted(seen), indent=2), encoding="utf-8")
 
 def main():
     articles = {}
