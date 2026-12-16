@@ -1,7 +1,7 @@
 name: Fetch NCSC-HR Security Feed
 on:
-  # schedule:
-  #   - cron: '7,22,37,52 * * * *'
+  schedule:
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -10,8 +10,6 @@ concurrency:
   cancel-in-progress: false
 jobs:
   fetch:
-    # Temporarily paused until RSS feed is fixed.
-    if: ${{ false }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
