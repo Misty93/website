@@ -1,5 +1,7 @@
 import calendar
 import json
+import os
+import time
 from datetime import datetime, timezone
 from html import escape
 from pathlib import Path
@@ -10,6 +12,37 @@ import feedparser
 FEEDS = {"All": "https://ncsc.hr/rss"}
 HEADER = "<!DOCTYPE html>\n<html lang=\"hr\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta\n    name=\"viewport\"\n    content=\"width=device-width, initial-scale=1.0\"\n  >\n  <title>NCSC-HR Security Feed</title>\n\n  <style>\n    body {\n      background-color: #121212;\n      color: #ffffff;\n      font-family: sans-serif;\n      padding: 2rem;\n      margin: 0;\n    }\n\n    h1 {\n      color: #ff4500;\n      font-size: 2rem;\n      margin-bottom: 1rem;\n    }\n\n    a {\n      color: #ff4500;\n      text-decoration: none;\n    }\n\n    a:hover {\n      text-decoration: underline;\n    }\n\n    .news-item {\n      margin-bottom: 1.5rem;\n      padding-bottom: 1rem;\n      border-bottom: 1px solid #333333;\n    }\n\n    .source {\n      font-size: 0.9em;\n      color: #aaaaaa;\n    }\n  </style>\n</head>\n\n<body>\n  <h1>NCSC-HR Security Feed</h1>\n\n  <p>\n    <a href=\"/\">← Back to homepage</a>\n  </p>\n\n  <p>Stay informed with cybersecurity news and security advisories relevant to Croatia, sourced directly from the National Cyber Security Centre (NCSC-HR).</p>\n  <p><a href=\"https://ncsc.hr/rss/sigurnosna-upozorenja\">Security Alerts RSS</a> · <a href=\"https://ncsc.hr/rss/novosti\">News RSS</a></p>\n"
 FOOTER = "\n  <p class=\"source\">Content sourced from NCSC-HR. She Hunts Threats is independent and not affiliated with NCSC-HR.</p>\n  <p><a href=\"/\">← Back to homepage</a></p>\n</body>\n</html>\n"
+
+def notify_discord(articles):
+    webhook = os.environ.get("DISCORD_NCSC_WEBHOOK", "")
+    if not webhook:
+        print("Discord webhook not configured; skipping notifications")
+        return
+    state = Path("ncsc_discord_seen.json")
+    ordered = sorted(articles.items(), key=lambda item: item[1][0])
+    if not state.exists():
+        state.write_text(json.dumps(sorted(articles), indent=2), encoding="utf-8")
+        print("Discord baseline initialized; historical articles not posted")
+        return
+    seen = set(json.loads(state.read_text(encoding="utf-8")))
+    for link, (_, title, published, category) in ordered:
+        if link in seen:
+            continue
+        payload = {"embeds": [{"title": title[:256], "url": link,
+                    "description": f"NCSC-HR · {category} · {published}"[:4096],
+                    "color": 16729344}], "allowed_mentions": {"parse": []}}
+        request = Request(webhook, data=json.dumps(payload).encode("utf-8"),
+                          headers={"Content-Type": "application/json", "User-Agent": "SheHuntsThreats/1.0"})
+        try:
+            with urlopen(request, timeout=20) as response:
+                if not 200 <= response.status < 300:
+                    raise RuntimeError("Unexpected Discord response")
+        except Exception as exc:
+            print(f"Discord delivery stopped: {type(exc).__name__}; will retry next run")
+            break
+        seen.add(link)
+        state.write_text(json.dumps(sorted(seen), indent=2), encoding="utf-8")
+        time.sleep(1)
 
 def main():
     articles = {}
@@ -59,6 +92,7 @@ def main():
     json_tmp = json_path.with_suffix(".tmp")
     json_tmp.write_text(json.dumps({"items": [{"url": link, "title": title, "published": published, "category": category} for link, (_, title, published, category) in latest]}, ensure_ascii=False, indent=2), encoding="utf-8")
     json_tmp.replace(json_path)
+    notify_discord(articles)
 
 if __name__ == "__main__":
     main()
