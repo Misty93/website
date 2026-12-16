@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-16T05:49:28.778231",
+  "generated_at": "2026-12-16T20:57:17.730947",
   "items": [
     {
-      "title": "Trend Micro Confirms Partner Portal Leak After NemesIIS Attack",
-      "url": "https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html",
-      "published": "Tue, 15 Dec 2026 22:07:13 +0000",
-      "source": "Security Affairs"
-    },
-    {
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-      "published": "Tue, 15 Dec 2026 15:53:52 -0500",
+      "title": "Resy dining reservation service taken offline after security incident",
+      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "published": "Wed, 16 Dec 2026 15:46:03 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-      "published": "Tue, 15 Dec 2026 15:00:03 -0500",
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "published": "Wed, 16 Dec 2026 15:42:34 -0500",
       "source": "BleepingComputer"
+    },
+    {
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "published": "Thu, 17 Dec 2026 00:56:51 +0530",
+      "source": "The Hacker News"
     }
   ]
 }
