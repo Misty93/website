@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "url": "https://ncsc.hr/hr/objavljene-preporuke-za-smanjivanje-rizika-od-kibernetickih-napada-provedenih-koristenjem-agentske-ui",
+      "title": "Objavljene Preporuke za smanjivanje rizika od kibernetičkih napada provedenih korištenjem agentske UI",
+      "published": "Thu, 17 Dec 2026 11:24:44 GMT",
+      "category": "News"
+    },
+    {
       "url": "https://ncsc.hr/hr/rss-kanali-za-pracenje-objava-ncsc-hr",
       "title": "RSS kanali za praćenje objava NCSC-HR",
       "published": "Wed, 16 Dec 2026 09:27:34 GMT",
@@ -11,12 +17,6 @@
       "title": "Aktivno iskorištavanje kritične ranjivosti u .NET razvojnom okviru",
       "published": "Wed, 09 Dec 2026 16:08:56 GMT",
       "category": "Security Alerts"
-    },
-    {
-      "url": "https://ncsc.hr/hr/republika-hrvatska-sudjelovala-u-medjunarodnoj-nato-vjezbi-kiberneticke-sigurnosti-cyber-coalition-2026",
-      "title": "Republika Hrvatska sudjelovala u međunarodnoj NATO vježbi kibernetičke sigurnosti Cyber Coalition 2026",
-      "published": "Mon, 07 Dec 2026 13:31:12 GMT",
-      "category": "News"
     }
   ]
 }
