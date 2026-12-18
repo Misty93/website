@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-18T04:55:56.796224",
+  "generated_at": "2026-12-18T17:36:26.829850",
   "items": [
     {
-      "title": "U.S. CISA adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog",
-      "url": "https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-      "published": "Thu, 17 Dec 2026 23:40:52 +0000",
-      "source": "Security Affairs"
-    },
-    {
-      "title": "EU Fines TikTok a Record €1.91 Billion Over Addictive Design",
-      "url": "https://securityaffairs.com/205806/laws-and-regulations/eu-fines-tiktok-a-record-e1-91-billion-over-addictive-design.html",
-      "published": "Thu, 17 Dec 2026 20:49:23 +0000",
-      "source": "Security Affairs"
-    },
-    {
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "published": "Thu, 17 Dec 2026 15:19:23 -0500",
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "published": "Fri, 18 Dec 2026 10:00:10 -0500",
       "source": "BleepingComputer"
+    },
+    {
+      "title": "Commercial spyware vendor Candiru Used Zero-Click Exploit to Target WeChat Android Users",
+      "url": "https://securityaffairs.com/205878/uncategorized/commercial-spyware-vendor-candiru-used-zero-click-exploit-to-target-wechat-android-users.html",
+      "published": "Fri, 18 Dec 2026 12:47:39 +0000",
+      "source": "Security Affairs"
+    },
+    {
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "published": "Fri, 18 Dec 2026 17:32:23 +0530",
+      "source": "The Hacker News"
     }
   ]
 }
