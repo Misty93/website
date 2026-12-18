@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-17T17:50:56.858131",
+  "generated_at": "2026-12-18T04:55:56.796224",
   "items": [
     {
-      "title": "Germany sends Android device alerts to Keenadu malware victims",
-      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-      "published": "Thu, 17 Dec 2026 12:32:37 -0500",
-      "source": "BleepingComputer"
+      "title": "U.S. CISA adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog",
+      "url": "https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+      "published": "Thu, 17 Dec 2026 23:40:52 +0000",
+      "source": "Security Affairs"
     },
     {
-      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-      "published": "Thu, 17 Dec 2026 11:38:25 -0500",
-      "source": "BleepingComputer"
+      "title": "EU Fines TikTok a Record €1.91 Billion Over Addictive Design",
+      "url": "https://securityaffairs.com/205806/laws-and-regulations/eu-fines-tiktok-a-record-e1-91-billion-over-addictive-design.html",
+      "published": "Thu, 17 Dec 2026 20:49:23 +0000",
+      "source": "Security Affairs"
     },
     {
-      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-      "published": "Thu, 17 Dec 2026 10:29:51 -0500",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "published": "Thu, 17 Dec 2026 15:19:23 -0500",
       "source": "BleepingComputer"
     }
   ]
