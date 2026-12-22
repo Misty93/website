@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-21T20:58:35.137842",
+  "generated_at": "2026-12-22T06:22:43.966348",
   "items": [
     {
-      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-      "published": "Mon, 21 Dec 2026 14:02:59 -0500",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-      "published": "Tue, 22 Dec 2026 00:23:31 +0530",
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "published": "Tue, 22 Dec 2026 08:09:40 +0530",
       "source": "The Hacker News"
     },
     {
-      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-      "published": "Tue, 22 Dec 2026 00:03:29 +0530",
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "published": "Tue, 22 Dec 2026 07:58:11 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "published": "Tue, 22 Dec 2026 07:56:28 +0530",
       "source": "The Hacker News"
     }
   ]
