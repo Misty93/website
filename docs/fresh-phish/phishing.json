@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 09:25:35 UTC",
+  "generated_at": "2026-12-22 16:41:51 UTC",
   "source": {
     "name": "Phishing.Database",
     "url": "https://github.com/Phishing-Database/Phishing.Database",
@@ -1520,27 +1520,27 @@
   "stats": {
     "domains": {
       "displayed": 500,
-      "collected_before_limit": 393474,
+      "collected_before_limit": 500,
       "limit": 500,
-      "retained_previous": true,
+      "hourly_count": 0,
       "daily_count": 3,
-      "hourly_count": 0
+      "retained_previous": true
     },
     "urls": {
       "displayed": 500,
-      "collected_before_limit": 789057,
+      "collected_before_limit": 500,
       "limit": 500,
-      "retained_previous": true,
+      "hourly_count": 0,
       "daily_count": 3,
-      "hourly_count": 0
+      "retained_previous": true
     },
     "ips": {
       "displayed": 500,
-      "collected_before_limit": 7132,
+      "collected_before_limit": 500,
       "limit": 500,
-      "retained_previous": true,
+      "hourly_count": 0,
       "daily_count": 3,
-      "hourly_count": 0
+      "retained_previous": true
     }
   }
 }
