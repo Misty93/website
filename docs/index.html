@@ -489,65 +489,44 @@
       const container = document.getElementById("phish-item");
 
       try {
-        const phish = await fetchJson(
-          "/fresh-phish/phishing.json"
-        );
+        const phish = await fetchJson("/fresh-phish/phishing.json");
+        const groups = [
+          { type: "DOMAIN", values: phish.domains },
+          { type: "URL", values: phish.urls },
+          { type: "IP", values: phish.ips }
+        ].map(group => ({
+          type: group.type,
+          values: Array.isArray(group.values)
+            ? group.values.filter(value => typeof value === "string" && value.trim()).slice(0, 3)
+            : []
+        }));
 
-        let phishHtml = "";
-        const phishItems = [];
-
-        if (phish.domains && phish.domains.length > 0) {
-          phish.domains.slice(0, 1).forEach(function (value) {
-            phishItems.push({
-              type: "DOMAIN",
-              value: value
-            });
-          });
+        const items = [];
+        for (let i = 0; i < 3 && items.length < 3; i++) {
+          for (const group of groups) {
+            if (group.values[i] && items.length < 3) {
+              items.push({ type: group.type, value: group.values[i] });
+            }
+          }
         }
 
-        if (phish.urls && phish.urls.length > 0) {
-          phish.urls.slice(0, 1).forEach(function (value) {
-            phishItems.push({
-              type: "URL",
-              value: value
-            });
-          });
+        container.replaceChildren();
+        for (const item of items) {
+          const row = document.createElement("div");
+          row.className = "list-item";
+          const link = document.createElement("a");
+          link.href = "/fresh-phish/";
+          link.style.overflowWrap = "anywhere";
+          link.textContent = item.type + ": " + item.value
+            .replace(/https?:\/\//gi, match => match.toLowerCase() === "https://" ? "hxxps://" : "hxxp://")
+            .replaceAll(".", "[.]");
+          row.append(link);
+          container.append(row);
         }
-
-        if (phish.ips && phish.ips.length > 0) {
-          phish.ips.slice(0, 1).forEach(function (value) {
-            phishItems.push({
-              type: "IP",
-              value: value
-            });
-          });
-        }
-
-        if (phishItems.length > 0) {
-          phishItems.slice(0, 3).forEach(function (item) {
-            const safeValue = String(item.value)
-              .replaceAll("http://", "hxxp://")
-              .replaceAll("https://", "hxxps://")
-              .replaceAll(".", "[.]");
-
-            phishHtml += `
-              <div class="list-item">
-                <a href="/fresh-phish/">
-                  ${item.type}: ${safeValue}
-                </a>
-              </div>
-            `;
-          });
-        } else {
-          phishHtml = "No Fresh Phish indicators available.";
-        }
-
-        container.innerHTML = phishHtml;
+        if (!items.length) container.textContent = "Fresh Phish feed is temporarily empty.";
       } catch (error) {
         console.error("Fresh Phish loading error:", error);
-
-        container.innerHTML =
-          '<span class="loading-error">Unable to load Fresh Phish.</span>';
+        container.textContent = "Unable to load Fresh Phish.";
       }
     }
 

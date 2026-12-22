@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 09:16:30 UTC",
+  "generated_at": "2026-12-22 09:25:35 UTC",
   "source": {
     "name": "Phishing.Database",
     "url": "https://github.com/Phishing-Database/Phishing.Database",
@@ -11,24 +11,45 @@
       "Phishing.Database Contributors"
     ]
   },
-  "domains": [],
-  "urls": [],
-  "ips": [],
+  "domains": [
+    "boutique-dofus.fr",
+    "grcontestzackretsport.000webhostapp.com",
+    "societegeneral-securedaccount.fr"
+  ],
+  "urls": [
+    "https://www.boutique-dofus.fr",
+    "https://www.boutique-dofus.fr/mmorpg",
+    "https://www.boutique-dofus.fr/mmorpg/actualites/recompenses/grimoire/succes"
+  ],
+  "ips": [
+    "194.26.231.162",
+    "23.252.79.152",
+    "40.160.238.200"
+  ],
   "stats": {
     "domains": {
-      "displayed": 0,
-      "collected_before_limit": 0,
-      "limit": 500
+      "displayed": 3,
+      "collected_before_limit": 3,
+      "limit": 500,
+      "hourly_count": 0,
+      "daily_count": 3,
+      "retained_previous": false
     },
     "urls": {
-      "displayed": 0,
-      "collected_before_limit": 0,
-      "limit": 500
+      "displayed": 3,
+      "collected_before_limit": 3,
+      "limit": 500,
+      "hourly_count": 0,
+      "daily_count": 3,
+      "retained_previous": false
     },
     "ips": {
-      "displayed": 0,
-      "collected_before_limit": 0,
-      "limit": 500
+      "displayed": 3,
+      "collected_before_limit": 3,
+      "limit": 500,
+      "hourly_count": 0,
+      "daily_count": 3,
+      "retained_previous": false
     }
   }
 }

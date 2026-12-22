@@ -472,8 +472,7 @@
       if (!value) return "";
 
       return value
-        .replaceAll("http://", "hxxp://")
-        .replaceAll("https://", "hxxps://")
+        .replace(/https?:\/\//gi, match => match.toLowerCase() === "https://" ? "hxxps://" : "hxxp://")
         .replaceAll(".", "[.]");
     }
 
@@ -536,14 +535,16 @@
         return;
       }
 
-      list.innerHTML = state.filtered.slice(0, 500).map(item => {
-        return `
-          <div class="ioc-item">
-            <span class="ioc-type">${item.type.toUpperCase()}</span>
-            ${defang(item.value)}
-          </div>
-        `;
-      }).join("");
+      list.replaceChildren();
+      for (const item of state.filtered.slice(0, 500)) {
+        const row = document.createElement("div");
+        row.className = "ioc-item";
+        const typeLabel = document.createElement("span");
+        typeLabel.className = "ioc-type";
+        typeLabel.textContent = item.type.toUpperCase();
+        row.append(typeLabel, document.createTextNode(defang(item.value)));
+        list.append(row);
+      }
     }
 
     async function loadFreshPhish() {

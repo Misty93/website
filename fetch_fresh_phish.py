@@ -1,33 +1,38 @@
 import json
+import ipaddress
 import re
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import urlsplit
 
 OUTPUT_DIR = Path("docs/fresh-phish")
 OUTPUT_FILE = OUTPUT_DIR / "phishing.json"
 
 BASE_URL = "https://raw.githubusercontent.com/Phishing-Database/Phishing.Database/master"
+OFFICIAL_DOWNLOADS = "https://phish.co.za/latest"
+
+
+def chunk(name):
+    return f"{BASE_URL}/{name}/{name}1.txt"
+
 
 FEEDS = {
-    "domains": [
-        f"{BASE_URL}/phishing-domains-NEW-last-hour.txt",
-        f"{BASE_URL}/phishing-domains-NEW-today.txt",
-        f"{BASE_URL}/phishing-domains-ACTIVE-today",
-        f"{BASE_URL}/phishing-domains-ACTIVE.txt",
-    ],
-    "urls": [
-        f"{BASE_URL}/phishing-links-NEW-last-hour.txt",
-        f"{BASE_URL}/phishing-links-NEW-today.txt",
-        f"{BASE_URL}/phishing-links-ACTIVE-today",
-        f"{BASE_URL}/phishing-links-ACTIVE.txt",
-    ],
-    "ips": [
-        f"{BASE_URL}/phishing-ips-NEW-last-hour.txt",
-        f"{BASE_URL}/phishing-ips-NEW-today.txt",
-        f"{BASE_URL}/phishing-IPs-ACTIVE-today",
-        f"{BASE_URL}/phishing-IPs-ACTIVE.txt",
-    ],
+    "domains": {
+        "recent": [chunk("phishing-domains-NEW-last-hour"), chunk("phishing-domains-NEW-today")],
+        "active": [chunk("phishing-domains-ACTIVE-today"), chunk("phishing-domains-ACTIVE"),
+                   f"{OFFICIAL_DOWNLOADS}/phishing-domains-ACTIVE.txt"],
+    },
+    "urls": {
+        "recent": [chunk("phishing-links-NEW-last-hour"), chunk("phishing-links-NEW-today")],
+        "active": [chunk("phishing-links-ACTIVE-today"), chunk("phishing-links-ACTIVE"),
+                   f"{OFFICIAL_DOWNLOADS}/phishing-links-ACTIVE.txt"],
+    },
+    "ips": {
+        "recent": [chunk("phishing-ips-NEW-last-hour"), chunk("phishing-ips-NEW-today")],
+        "active": [chunk("phishing-IPs-ACTIVE-today"), chunk("phishing-IPs-ACTIVE"),
+                   f"{OFFICIAL_DOWNLOADS}/phishing-IPs-ACTIVE.txt"],
+    },
 }
 
 LIMIT_PER_TYPE = 500
@@ -35,7 +40,8 @@ LIMIT_PER_TYPE = 500
 
 def fetch_lines(url):
     try:
-        with urllib.request.urlopen(url, timeout=60) as response:
+        request = urllib.request.Request(url, headers={"User-Agent": "SheHuntsThreats-FreshPhish/1.0"})
+        with urllib.request.urlopen(request, timeout=60) as response:
             text = response.read().decode("utf-8", errors="ignore")
     except Exception as error:
         print(f"[ERROR] Failed to fetch {url}: {error}")
@@ -82,6 +88,23 @@ def unique_keep_order(values):
     return result
 
 
+def valid_indicator(feed_type, value):
+    try:
+        if feed_type == "ips":
+            ipaddress.ip_address(value)
+            return True
+        if feed_type == "urls":
+            parsed = urlsplit(value)
+            return parsed.scheme.lower() in ("http", "https") and bool(parsed.hostname) and not re.search(r'[<>"\s]', value)
+        domain = value.rstrip(".").encode("idna").decode("ascii")
+        return len(domain) <= 253 and "." in domain and all(
+            re.fullmatch(r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?", label)
+            for label in domain.split(".")
+        )
+    except (ValueError, UnicodeError):
+        return False
+
+
 def main():
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -104,23 +127,46 @@ def main():
         "stats": {}
     }
 
-    for feed_type, urls in FEEDS.items():
-        collected = []
+    previous = {}
+    if OUTPUT_FILE.exists():
+        try:
+            previous = json.loads(OUTPUT_FILE.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            print("[WARN] Previous snapshot could not be read")
 
-        for url in urls:
-            print(f"[INFO] Fetching {feed_type}: {url}")
-            collected.extend(fetch_lines(url))
+    for feed_type, sources in FEEDS.items():
+        def valid(values):
+            return [value for value in unique_keep_order(values) if valid_indicator(feed_type, value)]
 
-        cleaned = unique_keep_order(collected)
+        old = valid(previous.get(feed_type, []))
+        hourly = valid(fetch_lines(sources["recent"][0]))
+        daily = valid(fetch_lines(sources["recent"][1]))
+        old_set = set(old)
+        new_today = [value for value in daily if value not in old_set]
 
-        data[feed_type] = cleaned[:LIMIT_PER_TYPE]
+        # Prefer the hourly batch, then newly observed daily entries.
+        # If both are empty, preserve the last known indicators in their original order.
+        collected = unique_keep_order(hourly + new_today + old + daily)
+
+        for url in sources["active"]:
+            if len(collected) >= LIMIT_PER_TYPE:
+                break
+            collected = unique_keep_order(collected + valid(fetch_lines(url)))
+
+        data[feed_type] = collected[:LIMIT_PER_TYPE]
         data["stats"][feed_type] = {
             "displayed": len(data[feed_type]),
-            "collected_before_limit": len(cleaned),
-            "limit": LIMIT_PER_TYPE
+            "collected_before_limit": len(collected),
+            "limit": LIMIT_PER_TYPE,
+            "hourly_count": len(hourly),
+            "daily_count": len(daily),
+            "retained_previous": bool(old and not hourly and not new_today),
         }
+        print(f"[INFO] {feed_type}: displayed {len(data[feed_type])}")
 
-        print(f"[INFO] {feed_type}: collected {len(cleaned)}, displayed {len(data[feed_type])}")
+    # Never replace a working snapshot with an empty one.
+    if not any(data[kind] for kind in FEEDS):
+        raise RuntimeError("No valid indicators returned by upstream feeds or previous snapshot")
 
     with OUTPUT_FILE.open("w", encoding="utf-8") as file:
         json.dump(data, file, indent=2, ensure_ascii=False)
