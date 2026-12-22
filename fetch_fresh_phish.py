@@ -13,24 +13,20 @@ BASE_URL = "https://raw.githubusercontent.com/Phishing-Database/Phishing.Databas
 OFFICIAL_DOWNLOADS = "https://phish.co.za/latest"
 
 
-def chunk(name):
-    return f"{BASE_URL}/{name}/{name}1.txt"
-
-
 FEEDS = {
     "domains": {
-        "recent": [chunk("phishing-domains-NEW-last-hour"), chunk("phishing-domains-NEW-today")],
-        "active": [chunk("phishing-domains-ACTIVE-today"), chunk("phishing-domains-ACTIVE"),
+        "recent": ["phishing-domains-NEW-last-hour", "phishing-domains-NEW-today"],
+        "active": ["phishing-domains-ACTIVE-today", "phishing-domains-ACTIVE",
                    f"{OFFICIAL_DOWNLOADS}/phishing-domains-ACTIVE.txt"],
     },
     "urls": {
-        "recent": [chunk("phishing-links-NEW-last-hour"), chunk("phishing-links-NEW-today")],
-        "active": [chunk("phishing-links-ACTIVE-today"), chunk("phishing-links-ACTIVE"),
+        "recent": ["phishing-links-NEW-last-hour", "phishing-links-NEW-today"],
+        "active": ["phishing-links-ACTIVE-today", "phishing-links-ACTIVE",
                    f"{OFFICIAL_DOWNLOADS}/phishing-links-ACTIVE.txt"],
     },
     "ips": {
-        "recent": [chunk("phishing-ips-NEW-last-hour"), chunk("phishing-ips-NEW-today")],
-        "active": [chunk("phishing-IPs-ACTIVE-today"), chunk("phishing-IPs-ACTIVE"),
+        "recent": ["phishing-ips-NEW-last-hour", "phishing-ips-NEW-today"],
+        "active": ["phishing-IPs-ACTIVE-today", "phishing-IPs-ACTIVE",
                    f"{OFFICIAL_DOWNLOADS}/phishing-IPs-ACTIVE.txt"],
     },
 }
@@ -61,6 +57,29 @@ def fetch_lines(url):
         lines.append(line)
 
     return lines
+
+
+def feed_chunks(name):
+    """Resolve the current chunk list from the upstream text manifest."""
+    if name.startswith("https://"):
+        yield fetch_lines(name)
+        return
+
+    folder = f"{BASE_URL}/{name}"
+    manifest = fetch_lines(f"{folder}/{name}.manifest.txt")
+    pattern = re.compile(re.escape(name) + r"\d+\.txt")
+    # Manifests may list the same chunk more than once.
+    files = list(dict.fromkeys(entry for entry in manifest if pattern.fullmatch(entry)))
+    if not files:
+        # Keep a known valid fallback if the manifest itself is temporarily unavailable.
+        files = [f"{name}1.txt"]
+
+    for filename in files:
+        yield fetch_lines(f"{folder}/{filename}")
+
+
+def read_feed(name):
+    return [value for part in feed_chunks(name) for value in part]
 
 
 def clean_indicator(value):
@@ -138,20 +157,28 @@ def main():
         def valid(values):
             return [value for value in unique_keep_order(values) if valid_indicator(feed_type, value)]
 
-        old = valid(previous.get(feed_type, []))
-        hourly = valid(fetch_lines(sources["recent"][0]))
-        daily = valid(fetch_lines(sources["recent"][1]))
+        old_values = previous.get(feed_type, [])
+        # Retain previously published indicators rather than revalidating and
+        # discarding them when the upstream source is temporarily unavailable.
+        old = list(dict.fromkeys(
+            value for value in old_values if isinstance(value, str) and value.strip()
+        )) if isinstance(old_values, list) else []
+        hourly = valid(read_feed(sources["recent"][0]))
+        daily = valid(read_feed(sources["recent"][1]))
         old_set = set(old)
         new_today = [value for value in daily if value not in old_set]
 
         # Prefer the hourly batch, then newly observed daily entries.
         # If both are empty, preserve the last known indicators in their original order.
-        collected = unique_keep_order(hourly + new_today + old + daily)
+        collected = list(dict.fromkeys(hourly + new_today + old + daily))
 
-        for url in sources["active"]:
+        for source in sources["active"]:
             if len(collected) >= LIMIT_PER_TYPE:
                 break
-            collected = unique_keep_order(collected + valid(fetch_lines(url)))
+            for part in feed_chunks(source):
+                collected = list(dict.fromkeys(collected + valid(part)))
+                if len(collected) >= LIMIT_PER_TYPE:
+                    break
 
         data[feed_type] = collected[:LIMIT_PER_TYPE]
         data["stats"][feed_type] = {
