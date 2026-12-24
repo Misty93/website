@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-23T18:54:00.567519",
+  "generated_at": "2026-12-24T05:45:36.670244",
   "items": [
     {
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "published": "Wed, 23 Dec 2026 13:33:14 -0500",
+      "title": "Anthropic Says Its OSS Scanner Helped Fix More Than 21,000 Vulnerabilities",
+      "url": "https://securityaffairs.com/206287/ai/anthropic-says-its-oss-scanner-helped-fix-more-than-21000-vulnerabilities.html",
+      "published": "Wed, 23 Dec 2026 21:37:58 +0000",
+      "source": "Security Affairs"
+    },
+    {
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "published": "Wed, 23 Dec 2026 15:56:29 -0500",
       "source": "BleepingComputer"
     },
     {
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "published": "Wed, 23 Dec 2026 12:40:49 -0500",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "published": "Wed, 23 Dec 2026 15:19:22 -0500",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "published": "Wed, 23 Dec 2026 22:20:51 +0530",
-      "source": "The Hacker News"
     }
   ]
 }
