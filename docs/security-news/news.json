@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-25T05:35:40.220644",
+  "generated_at": "2026-12-25T18:36:49.352282",
   "items": [
     {
-      "title": "Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People",
-      "url": "https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html",
-      "published": "Fri, 25 Dec 2026 01:45:20 +0000",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "published": "Fri, 25 Dec 2026 23:58:52 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs",
+      "url": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html",
+      "published": "Fri, 25 Dec 2026 17:35:40 +0000",
       "source": "Security Affairs"
     },
     {
-      "title": "CVE-2026-159651",
-      "url": "https://www.tenable.com/cve/CVE-2026-159651",
-      "published": "Fri, 25 Dec 2026 00:21:07 GMT",
-      "source": "Tenable CVE"
-    },
-    {
-      "title": "CVE-2026-159612",
-      "url": "https://www.tenable.com/cve/CVE-2026-159612",
-      "published": "Fri, 25 Dec 2026 00:21:07 GMT",
-      "source": "Tenable CVE"
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "published": "Fri, 25 Dec 2026 22:49:21 +0530",
+      "source": "The Hacker News"
     }
   ]
 }
