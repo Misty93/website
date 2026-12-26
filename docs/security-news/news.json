@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-25T18:36:49.352282",
+  "generated_at": "2026-12-26T05:30:41.516517",
   "items": [
     {
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "published": "Fri, 25 Dec 2026 23:58:52 +0530",
-      "source": "The Hacker News"
+      "title": "CVE-2026-90649",
+      "url": "https://www.tenable.com/cve/CVE-2026-90649",
+      "published": "Sat, 26 Dec 2026 00:18:28 GMT",
+      "source": "Tenable CVE"
     },
     {
-      "title": "Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs",
-      "url": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html",
-      "published": "Fri, 25 Dec 2026 17:35:40 +0000",
-      "source": "Security Affairs"
+      "title": "CVE-2026-150062",
+      "url": "https://www.tenable.com/cve/CVE-2026-150062",
+      "published": "Sat, 26 Dec 2026 00:18:27 GMT",
+      "source": "Tenable CVE"
     },
     {
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "published": "Fri, 25 Dec 2026 22:49:21 +0530",
-      "source": "The Hacker News"
+      "title": "CVE-2026-150061",
+      "url": "https://www.tenable.com/cve/CVE-2026-150061",
+      "published": "Sat, 26 Dec 2026 00:18:27 GMT",
+      "source": "Tenable CVE"
     }
   ]
 }
