@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-26T05:30:41.516517",
+  "generated_at": "2026-12-26T17:34:57.300772",
   "items": [
     {
-      "title": "CVE-2026-90649",
-      "url": "https://www.tenable.com/cve/CVE-2026-90649",
-      "published": "Sat, 26 Dec 2026 00:18:28 GMT",
-      "source": "Tenable CVE"
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "published": "Sat, 26 Dec 2026 11:49:38 -0500",
+      "source": "BleepingComputer"
     },
     {
-      "title": "CVE-2026-150062",
-      "url": "https://www.tenable.com/cve/CVE-2026-150062",
-      "published": "Sat, 26 Dec 2026 00:18:27 GMT",
-      "source": "Tenable CVE"
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "published": "Sat, 26 Dec 2026 10:32:34 -0500",
+      "source": "BleepingComputer"
     },
     {
-      "title": "CVE-2026-150061",
-      "url": "https://www.tenable.com/cve/CVE-2026-150061",
-      "published": "Sat, 26 Dec 2026 00:18:27 GMT",
-      "source": "Tenable CVE"
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "published": "Sat, 26 Dec 2026 09:31:40 -0500",
+      "source": "BleepingComputer"
     }
   ]
 }
