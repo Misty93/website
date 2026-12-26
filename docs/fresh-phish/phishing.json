@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 16:18:13 UTC",
+  "generated_at": "2026-12-26 20:49:52 UTC",
   "source": {
     "name": "Phishing.Database",
     "url": "https://github.com/Phishing-Database/Phishing.Database",
@@ -12,6 +12,14 @@
     ]
   },
   "domains": [
+    "91-clubs.org",
+    "achandlerschandlery.com",
+    "cake-wallet-web.at",
+    "featherwallet.com",
+    "funhub.tw",
+    "proofcore.io",
+    "tashanwinlogin.app",
+    "wudav.com",
     "boutique-dofus.fr",
     "grcontestzackretsport.000webhostapp.com",
     "societegeneral-securedaccount.fr",
@@ -503,15 +511,7 @@
     "0172844bks.7m.pl",
     "017795384.com",
     "0177.datingg-voice.workers.dev",
-    "0178ad5f.satgrjtxcvdv.org.cn",
-    "01793008-2b5e-4bbb-a429-3ff58af1c013.htmlcomponentservice.com",
-    "017a468d.huaxinsbm.com",
-    "01837643.filesusr.com",
-    "0184893-904.com",
-    "018740-recoverpage.000webhostapp.com",
-    "01888f90-c5de-40b5-aa35-28082cf97171.htmlcomponentservice.com",
-    "018b1483.htengsc.com",
-    "018f3b18cc2962586.temporary.link"
+    "0178ad5f.satgrjtxcvdv.org.cn"
   ],
   "urls": [
     "https://www.boutique-dofus.fr",
@@ -1520,11 +1520,11 @@
   "stats": {
     "domains": {
       "displayed": 500,
-      "collected_before_limit": 500,
+      "collected_before_limit": 508,
       "limit": 500,
-      "hourly_count": 0,
+      "hourly_count": 8,
       "daily_count": 3,
-      "retained_previous": true
+      "retained_previous": false
     },
     "urls": {
       "displayed": 500,
