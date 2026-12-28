@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 06:14:29 UTC",
+  "generated_at": "2026-12-28 16:37:08 UTC",
   "source": {
     "name": "Phishing.Database",
     "url": "https://github.com/Phishing-Database/Phishing.Database",
@@ -1531,7 +1531,7 @@
       "collected_before_limit": 500,
       "limit": 500,
       "hourly_count": 0,
-      "daily_count": 0,
+      "daily_count": 3,
       "retained_previous": true
     },
     "ips": {
