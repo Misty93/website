@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-27T17:56:56.326426",
+  "generated_at": "2026-12-28T05:50:48.651621",
   "items": [
     {
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "published": "Sun, 27 Dec 2026 11:40:59 -0500",
-      "source": "BleepingComputer"
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "published": "Mon, 28 Dec 2026 10:04:56 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 128",
-      "url": "https://securityaffairs.com/206609/breaking-news/security-affairs-malware-newsletter-round-128.html",
-      "published": "Sun, 27 Dec 2026 16:17:04 +0000",
-      "source": "Security Affairs"
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "published": "Mon, 28 Dec 2026 09:46:20 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "published": "Sun, 27 Dec 2026 10:37:46 -0500",
-      "source": "BleepingComputer"
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "published": "Mon, 28 Dec 2026 09:19:24 +0530",
+      "source": "The Hacker News"
     }
   ]
 }
