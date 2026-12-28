@@ -4,7 +4,10 @@ import os
 import time
 from datetime import datetime, timezone
 from html import escape
+from http.client import IncompleteRead
 from pathlib import Path
+from ssl import SSLCertVerificationError
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit, urljoin, urlunsplit
 from urllib.request import Request, urlopen
 import feedparser
@@ -52,12 +55,36 @@ def notify_discord(articles):
             seen.add(marker)
             state.write_text(json.dumps(sorted(seen), indent=2), encoding="utf-8")
 
+def fetch_rss(url):
+    request = Request(url, headers={"User-Agent": "SheHuntsThreats/1.0"})
+    attempts = 3
+    for attempt in range(1, attempts + 1):
+        try:
+            with urlopen(request, timeout=60) as response:
+                return response.read(5000001)
+        except HTTPError as exc:
+            if exc.code not in (408, 429, 500, 502, 503, 504):
+                exc.close()
+                raise
+            exc.close()
+            error = exc
+        except URLError as exc:
+            # Certificate validation failures are not transient network errors.
+            if isinstance(exc.reason, SSLCertVerificationError):
+                raise
+            error = exc
+        except (TimeoutError, ConnectionError, IncompleteRead) as exc:
+            error = exc
+        print(f"NCSC RSS download attempt {attempt}/{attempts} failed: {error}", flush=True)
+        if attempt == attempts:
+            raise RuntimeError("NCSC RSS download failed; existing news and Discord state remain unchanged") from error
+        time.sleep(5 * attempt)
+
+
 def main():
     articles = {}
     for category, url in FEEDS.items():
-        request = Request(url, headers={"User-Agent": "SheHuntsThreats/1.0"})
-        with urlopen(request, timeout=30) as response:
-            data = response.read(5000001)
+        data = fetch_rss(url)
         if len(data) > 5000000:
             raise ValueError("Feed exceeds size limit")
         feed = feedparser.parse(data)
