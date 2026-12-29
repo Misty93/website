@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-29T06:49:55.374347",
+  "generated_at": "2026-12-29T19:49:33.073672",
   "items": [
     {
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "published": "Tue, 29 Dec 2026 09:48:04 +0530",
-      "source": "The Hacker News"
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "published": "Tue, 29 Dec 2026 14:17:32 -0500",
+      "source": "BleepingComputer"
     },
     {
-      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-      "published": "Tue, 29 Dec 2026 09:37:44 +0530",
-      "source": "The Hacker News"
+      "title": "Dutch Banks Face Cyber Threats as Customers Lose Online Access",
+      "url": "https://securityaffairs.com/206840/security/dutch-banks-face-cyber-threats-as-customers-lose-online-access.html",
+      "published": "Tue, 29 Dec 2026 18:32:59 +0000",
+      "source": "Security Affairs"
     },
     {
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-      "published": "Tue, 29 Dec 2026 09:18:40 +0530",
-      "source": "The Hacker News"
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "published": "Tue, 29 Dec 2026 11:32:43 -0500",
+      "source": "BleepingComputer"
     }
   ]
 }
