@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-28T22:15:45.185979",
+  "generated_at": "2026-12-29T06:49:55.374347",
   "items": [
     {
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-      "published": "Mon, 28 Dec 2026 16:37:41 -0500",
-      "source": "BleepingComputer"
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "published": "Tue, 29 Dec 2026 09:48:04 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-      "published": "Mon, 28 Dec 2026 14:59:35 -0500",
-      "source": "BleepingComputer"
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "published": "Tue, 29 Dec 2026 09:37:44 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find",
-      "url": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html",
-      "published": "Mon, 28 Dec 2026 19:18:30 +0000",
-      "source": "Security Affairs"
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "published": "Tue, 29 Dec 2026 09:18:40 +0530",
+      "source": "The Hacker News"
     }
   ]
 }
