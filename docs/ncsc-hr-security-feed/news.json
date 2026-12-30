@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "url": "https://ncsc.hr/hr/objavljene-preporuke-za-prijelaz-na-post-kvantnu-kriptografiju",
+      "title": "Objavljene preporuke za prijelaz na post-kvantnu kriptografiju",
+      "published": "Wed, 30 Dec 2026 10:46:31 GMT",
+      "category": "News"
+    },
+    {
       "url": "https://ncsc.hr/hr/zajednicka-izjava-europskih-institucija-o-kibernetickim-prijetnjama-povezanima-s-umjetnom-inteligencijom",
       "title": "Zajednička izjava europskih institucija o kibernetičkim prijetnjama povezanima s umjetnom inteligencijom",
       "published": "Mon, 21 Dec 2026 09:18:41 GMT",
@@ -10,12 +16,6 @@
       "url": "https://ncsc.hr/hr/objavljene-preporuke-za-smanjivanje-rizika-od-kibernetickih-napada-provedenih-koristenjem-agentske-ui",
       "title": "Objavljene Preporuke za smanjivanje rizika od kibernetičkih napada provedenih korištenjem agentske UI",
       "published": "Thu, 17 Dec 2026 10:24:44 GMT",
-      "category": "News"
-    },
-    {
-      "url": "https://ncsc.hr/hr/rss-kanali-za-pracenje-objava-ncsc-hr",
-      "title": "RSS kanali za praćenje objava NCSC-HR",
-      "published": "Wed, 16 Dec 2026 08:27:34 GMT",
       "category": "News"
     }
   ]
