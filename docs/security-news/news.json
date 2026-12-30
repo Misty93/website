@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-29T19:49:33.073672",
+  "generated_at": "2026-12-30T05:53:25.162407",
   "items": [
     {
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "published": "Tue, 29 Dec 2026 14:17:32 -0500",
-      "source": "BleepingComputer"
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "published": "Wed, 30 Dec 2026 10:48:45 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Dutch Banks Face Cyber Threats as Customers Lose Online Access",
-      "url": "https://securityaffairs.com/206840/security/dutch-banks-face-cyber-threats-as-customers-lose-online-access.html",
-      "published": "Tue, 29 Dec 2026 18:32:59 +0000",
-      "source": "Security Affairs"
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "published": "Wed, 30 Dec 2026 08:08:42 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "published": "Tue, 29 Dec 2026 11:32:43 -0500",
-      "source": "BleepingComputer"
+      "title": "CVE-2026-16483",
+      "url": "https://www.tenable.com/cve/CVE-2026-16483",
+      "published": "Wed, 30 Dec 2026 01:18:16 GMT",
+      "source": "Tenable CVE"
     }
   ]
 }
