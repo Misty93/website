@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-31T05:55:00.189836",
+  "generated_at": "2026-12-31T19:43:28.648772",
   "items": [
     {
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-      "published": "Thu, 31 Dec 2026 07:47:50 +0530",
-      "source": "The Hacker News"
+      "title": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion",
+      "url": "https://securityaffairs.com/206971/ai/ai-giants-under-attack-google-suffers-data-theft-anthropic-stops-intrusion.html",
+      "published": "Thu, 31 Dec 2026 18:11:06 +0000",
+      "source": "Security Affairs"
     },
     {
-      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "published": "Thu, 31 Dec 2026 06:48:44 +0530",
-      "source": "The Hacker News"
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "published": "Thu, 31 Dec 2026 11:14:11 -0500",
+      "source": "BleepingComputer"
     },
     {
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "published": "Thu, 31 Dec 2026 06:44:13 +0530",
-      "source": "The Hacker News"
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "published": "Thu, 31 Dec 2026 10:49:47 -0500",
+      "source": "BleepingComputer"
     }
   ]
 }
