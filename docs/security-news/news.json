@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-30T19:19:43.054751",
+  "generated_at": "2026-12-31T05:55:00.189836",
   "items": [
     {
-      "title": "Wyoming Declares Cyber Emergency After Wave of Attacks on State Systems",
-      "url": "https://securityaffairs.com/206926/cyber-crime/wyoming-declares-cyber-emergency-after-wave-of-attacks-on-state-systems.html",
-      "published": "Wed, 30 Dec 2026 18:51:32 +0000",
-      "source": "Security Affairs"
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "published": "Thu, 31 Dec 2026 07:47:50 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Princess Cruises phishing emails use real customer booking data",
-      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-      "published": "Wed, 30 Dec 2026 11:31:42 -0500",
-      "source": "BleepingComputer"
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "published": "Thu, 31 Dec 2026 06:48:44 +0530",
+      "source": "The Hacker News"
     },
     {
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-      "published": "Wed, 30 Dec 2026 10:26:18 -0500",
-      "source": "BleepingComputer"
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "published": "Thu, 31 Dec 2026 06:44:13 +0530",
+      "source": "The Hacker News"
     }
   ]
 }
