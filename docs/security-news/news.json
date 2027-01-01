@@ -1,23 +1,23 @@
 {
-  "generated_at": "2027-01-01T06:21:07.927525",
+  "generated_at": "2027-01-01T19:42:03.741197",
   "items": [
     {
-      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
-      "published": "Fri, 01 Jan 2027 11:17:13 +0530",
-      "source": "The Hacker News"
+      "title": "Linux/VC2: A New IoT Botnet Combines DDoS Attacks, Proxy Abuse and Remote Control",
+      "url": "https://securityaffairs.com/207026/malware/linux-vc2-a-new-iot-botnet-combines-ddos-attacks-proxy-abuse-and-remote-control.html",
+      "published": "Fri, 01 Jan 2027 18:53:42 +0000",
+      "source": "Security Affairs"
     },
     {
-      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-      "published": "Fri, 01 Jan 2027 07:33:26 +0530",
-      "source": "The Hacker News"
+      "title": "U.S. CISA adds Halo Service Solutions HaloPSA flaw to its Known Exploited Vulnerabilities catalog",
+      "url": "https://securityaffairs.com/207013/security/u-s-cisa-adds-halo-service-solutions-halopsa-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
+      "published": "Fri, 01 Jan 2027 18:29:07 +0000",
+      "source": "Security Affairs"
     },
     {
-      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
-      "published": "Thu, 31 Dec 2026 15:56:54 -0500",
-      "source": "BleepingComputer"
+      "title": "North Korea, Where Cybercrime Pays the State’s Bills",
+      "url": "https://securityaffairs.com/207000/cyber-crime/north-korea-where-cybercrime-pays-the-states-bills.html",
+      "published": "Fri, 01 Jan 2027 16:59:54 +0000",
+      "source": "Security Affairs"
     }
   ]
 }
