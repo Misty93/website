@@ -1,22 +1,22 @@
 {
-  "generated_at": "2027-01-01T19:42:03.741197",
+  "generated_at": "2027-01-02T05:45:34.953683",
   "items": [
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "published": "Sat, 02 Jan 2027 07:22:58 +0530",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Zoho Confirms Employee Credentials Stolen in Social Engineering Attack",
+      "url": "https://securityaffairs.com/207037/data-breach/zoho-confirms-employee-credentials-stolen-in-social-engineering-attack.html",
+      "published": "Fri, 01 Jan 2027 21:11:46 +0000",
+      "source": "Security Affairs"
+    },
     {
       "title": "Linux/VC2: A New IoT Botnet Combines DDoS Attacks, Proxy Abuse and Remote Control",
       "url": "https://securityaffairs.com/207026/malware/linux-vc2-a-new-iot-botnet-combines-ddos-attacks-proxy-abuse-and-remote-control.html",
       "published": "Fri, 01 Jan 2027 18:53:42 +0000",
-      "source": "Security Affairs"
-    },
-    {
-      "title": "U.S. CISA adds Halo Service Solutions HaloPSA flaw to its Known Exploited Vulnerabilities catalog",
-      "url": "https://securityaffairs.com/207013/security/u-s-cisa-adds-halo-service-solutions-halopsa-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
-      "published": "Fri, 01 Jan 2027 18:29:07 +0000",
-      "source": "Security Affairs"
-    },
-    {
-      "title": "North Korea, Where Cybercrime Pays the State’s Bills",
-      "url": "https://securityaffairs.com/207000/cyber-crime/north-korea-where-cybercrime-pays-the-states-bills.html",
-      "published": "Fri, 01 Jan 2027 16:59:54 +0000",
       "source": "Security Affairs"
     }
   ]
